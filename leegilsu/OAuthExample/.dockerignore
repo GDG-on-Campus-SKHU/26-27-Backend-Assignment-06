@@ -1,0 +1,10 @@
+.git
+.github
+.gradle
+.idea
+*.iml
+.env
+.env.*
+out
+logs
+certbot/
